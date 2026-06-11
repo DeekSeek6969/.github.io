@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoldenMemory API · DeepSeek V4 Flash Gateway</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #f5f7fe 0%, #e9eef5 100%);
+      color: #1a2a3a;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* header */
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .logo {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #1e3c72, #2b4c7c);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      color: #2c5a7a;
+      margin-top: 0.5rem;
+    }
+
+    /* cards */
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2b4c7c;
+      padding-left: 1rem;
+      color: #0f2b3d;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin: 1.5rem 0 1rem;
+      color: #1e4a76;
+    }
+
+    /* price grid */
+    .price-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+      margin: 1.5rem 0;
+    }
+
+    .price-item {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      flex: 1;
+      min-width: 160px;
+      text-align: center;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+      border: 1px solid #e2edf7;
+    }
+
+    .price-label {
+      font-weight: 600;
+      color: #2c5a7a;
+      margin-bottom: 0.5rem;
+    }
+
+    .price-value {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #1e3c72;
+    }
+
+    .price-sub {
+      font-size: 0.8rem;
+      color: #6c8eae;
+    }
+
+    /* code blocks */
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 1.2rem;
+      border-radius: 1rem;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      margin: 1rem 0;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    code {
+      font-family: monospace;
+      background: #f0f2f5;
+      padding: 0.2rem 0.4rem;
+      border-radius: 0.5rem;
+      font-size: 0.85rem;
+      color: #1e3c72;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1e3c72;
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border-radius: 3rem;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0.5rem 0.5rem 0 0;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #0f2a4a;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: #5a7e9e;
+      border-top: 1px solid #cbdde9;
+      padding-top: 2rem;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 1.2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      .price-value {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo">⚡ GoldenMemory API</div>
+    <div class="tagline">Fast · Affordable · Developer‑first</div>
+    <div style="margin-top: 1rem;">
+      <span style="background: #eef2ff; padding: 0.3rem 1rem; border-radius: 2rem; font-size: 0.9rem;">🚀 DeepSeek V4 Flash – OpenAI‑compatible gateway</span>
+    </div>
+  </div>
+
+  <!-- 简介卡片 -->
+  <div class="card">
+    <h2>✨ Why GoldenMemory?</h2>
+    <p style="font-size: 1.1rem; margin-bottom: 1rem;">We provide <strong>stable, low‑latency access</strong> to DeepSeek V4 Flash via Hong Kong nodes. No corporate card required, and you get real‑time usage dashboard + human support.</p>
+    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+      <li>✅ <strong>50% cheaper</strong> than OpenRouter</li>
+      <li>✅ <strong>$5 minimum top‑up</strong> – pay as you go</li>
+      <li>✅ <strong>Payoneer & crypto accepted</strong> (USDT soon)</li>
+      <li>✅ <strong>Telegram support</strong> – reply within 24h</li>
+      <li>✅ <strong>Hong Kong servers</strong> – low latency for APAC</li>
+    </ul>
+  </div>
+
+  <!-- 价格表 -->
+  <div class="card">
+    <h2>💰 Pricing (USD per 1M tokens)</h2>
+    <div class="price-grid">
+      <div class="price-item"><div class="price-label">📥 Input</div><div class="price-value">$0.26</div></div>
+      <div class="price-item"><div class="price-label">📤 Output</div><div class="price-value">$0.50</div></div>
+      <div class="price-item"><div class="price-label">💾 Cache Read</div><div class="price-value">$0.14</div></div>
+      <div class="price-item"><div class="price-label">✍️ Cache Write</div><div class="price-value">$0.14</div></div>
+    </div>
+    <p style="text-align: center; margin-top: 1rem;">🎯 <strong>Minimum top‑up: $5</strong> — no subscription, no hidden fees.</p>
+  </div>
+
+  <!-- API 信息 -->
+  <div class="card">
+    <h2>🔌 API Endpoint</h2>
+    <pre style="background: #1e293b;"><code style="background: none; color: #e2e8f0;">Base URL: https://api.goldenmemory.top/v1
+Model name: deepseek-v4-flash
+Authentication: Bearer YOUR_API_KEY</code></pre>
+
+    <h3>🐍 Python (OpenAI SDK)</h3>
+    <pre><code>from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://api.goldenmemory.top/v1",
+    api_key="sk-YourApiKeyHere"
+)
+
+response = client.chat.completions.create(
+    model="deepseek-v4-flash",
+    messages=[{"role": "user", "content": "Hello!"}]
+)
+print(response.choices[0].message.content)</code></pre>
+
+    <h3>📡 cURL</h3>
+    <pre><code>curl https://api.goldenmemory.top/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-YourApiKeyHere" \
+  -d '{
+    "model": "deepseek-v4-flash",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
+  </div>
+
+  <!-- 购买/联系 -->
+  <div class="card">
+    <h2>💎 Get Your API Key</h2>
+    <p>Contact us to start using the API. We’ll send you a key and initial credits ($0.5 free trial upon request).</p>
+    <div class="contact">
+      <a href="https://t.me/yourtelegramhandle" class="btn" target="_blank">📱 Telegram</a>
+      <a href="mailto:your-email@example.com" class="btn">✉️ Email</a>
+    </div>
+    <p style="margin-top: 1rem; font-size: 0.9rem; text-align: center;">🔒 Secure, transparent usage dashboard included.</p>
+  </div>
+
+  <footer>
+    © 2026 GoldenMemory API — AI infrastructure for developers. <br>
+    <span style="font-size: 0.8rem;">API gateway hosted in Hong Kong · 24h support</span>
+  </footer>
+</div>
+</body>
+</html>
